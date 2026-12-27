@@ -1,4 +1,4 @@
-FROM maven:3.9-amazoncorretto-21 as backend
+FROM maven:3.10-amazoncorretto-21 as backend
 WORKDIR /backend
 COPY pom.xml .
 COPY lombok.config .
