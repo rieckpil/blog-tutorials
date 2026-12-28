@@ -35,7 +35,7 @@
 		<dependency>
 			<groupId>org.primefaces</groupId>
 			<artifactId>primefaces</artifactId>
-			<version>8.0</version>
+			<version>13.0.16-LTS</version>
 		</dependency>
 		<dependency>
 			<groupId>org.omnifaces</groupId>
