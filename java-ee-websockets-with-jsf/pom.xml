@@ -47,7 +47,7 @@
 		<dependency>
 			<groupId>org.primefaces</groupId>
 			<artifactId>primefaces</artifactId>
-			<version>7.0.RC3</version>
+			<version>13.0.16-LTS</version>
 		</dependency>
 		<dependency>
 			<groupId>org.primefaces.themes</groupId>
